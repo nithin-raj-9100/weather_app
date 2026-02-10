@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Sora", "Segoe UI", sans-serif;
+  --font-sans: "Outfit", "Segoe UI", sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --app-bg: #f4f7ff;
+  --app-glow: radial-gradient(circle at 15% 15%, rgba(2, 132, 199, 0.2), transparent 40%),
+    radial-gradient(circle at 85% 12%, rgba(79, 70, 229, 0.16), transparent 45%),
+    radial-gradient(circle at 50% 90%, rgba(13, 148, 136, 0.12), transparent 50%);
+  --app-overlay: none;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-accent: #0369a1;
+  --card-bg: rgba(255, 255, 255, 0.74);
+  --card-border: rgba(15, 23, 42, 0.14);
+  --subtle-bg: rgba(255, 255, 255, 0.62);
+  --subtle-border: rgba(15, 23, 42, 0.12);
+  --card-hover-bg: rgba(125, 211, 252, 0.18);
+  --chip-bg: rgba(14, 165, 233, 0.12);
+  --chip-border: rgba(14, 165, 233, 0.34);
+  --chip-text: #075985;
+  --control-bg: rgba(255, 255, 255, 0.8);
+  --control-border: rgba(15, 23, 42, 0.2);
+  --control-hover-bg: rgba(241, 245, 249, 0.95);
+  --focus-ring: #0891b2;
+  --error-bg: rgba(254, 242, 242, 0.86);
+  --error-border: rgba(225, 29, 72, 0.35);
+  --error-text: #881337;
+  --ambient-cyan: rgba(14, 165, 233, 0.18);
+  --ambient-indigo: rgba(79, 70, 229, 0.14);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --app-bg: #020817;
+  --app-glow: radial-gradient(circle at 12% 18%, rgba(56, 189, 248, 0.3), transparent 36%),
+    radial-gradient(circle at 82% 14%, rgba(168, 85, 247, 0.24), transparent 42%),
+    radial-gradient(circle at 46% 88%, rgba(45, 212, 191, 0.2), transparent 52%);
+  --app-overlay: linear-gradient(180deg, rgba(2, 6, 23, 0.28) 0%, rgba(2, 6, 23, 0.78) 100%),
+    radial-gradient(circle at 30% 40%, rgba(15, 23, 42, 0.25) 0%, transparent 58%);
+  --text-primary: #f8fbff;
+  --text-secondary: #d3def2;
+  --text-accent: #8be9ff;
+  --card-bg: rgba(8, 15, 31, 0.74);
+  --card-border: rgba(125, 211, 252, 0.22);
+  --subtle-bg: rgba(10, 20, 38, 0.8);
+  --subtle-border: rgba(148, 163, 184, 0.25);
+  --card-hover-bg: rgba(56, 189, 248, 0.18);
+  --chip-bg: rgba(56, 189, 248, 0.15);
+  --chip-border: rgba(125, 211, 252, 0.44);
+  --chip-text: #e0f7ff;
+  --control-bg: rgba(8, 15, 31, 0.72);
+  --control-border: rgba(125, 211, 252, 0.28);
+  --control-hover-bg: rgba(15, 23, 42, 0.95);
+  --focus-ring: #7dd3fc;
+  --error-bg: rgba(136, 19, 55, 0.45);
+  --error-border: rgba(251, 113, 133, 0.5);
+  --error-text: #ffe4e6;
+  --ambient-cyan: rgba(56, 189, 248, 0.24);
+  --ambient-indigo: rgba(168, 85, 247, 0.2);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background: var(--app-bg);
+  color: var(--text-primary);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 250ms ease, color 250ms ease;
+}
+
+#root {
+  min-height: 100vh;
+}
